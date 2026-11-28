@@ -15,5 +15,5 @@ tags: ["tools", "internet", "IMI-Showtime"]
 * https://auth.alpaka.space/services/
   * https://docs.alpaka.space/ öffentlich
   * https://docs.alpaka.space/tools/Fahrplan/
-  * pads https://docs.alpaka.space/tools/Pads/
+  * pads https://docs.alpaka.space/tools/Pads/ https://pad.alpaka.space/
   * wiki js https://docs.alpaka.space/tools/Wiki/ 
