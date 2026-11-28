@@ -11,3 +11,9 @@ tags: ["tools", "internet", "IMI-Showtime"]
 * https://platform.openmeet.net/ (meet-up alternative)
 * https://hedgedoc.org/
 * https://yopad.eu/
+* gitlab https://git.alpaka.space/
+* https://auth.alpaka.space/services/
+  * https://docs.alpaka.space/ öffentlich
+  * https://docs.alpaka.space/tools/Fahrplan/
+  * pads https://docs.alpaka.space/tools/Pads/
+  * wiki js https://docs.alpaka.space/tools/Wiki/ 
